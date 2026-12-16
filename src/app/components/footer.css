@@ -1,0 +1,14 @@
+.footer {
+  background-color: var(--color-accent);
+  color: #003a5c;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 8px 16px;
+  margin-top: auto; /* empurra o footer para o fundo da página */
+}
+
+.footer h3 {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}

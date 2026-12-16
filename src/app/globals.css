@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* ---------- Tokens (cores, sombras, raios) ---------- */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --color-primary: #1e88d6;
+  --color-primary-hover: #1670ad;
+  --color-accent: #66ccff;
+  --color-nav: #e53935;
+  --color-nav-hover: #c62828;
+  --color-danger: #d64545;
+  --color-danger-hover: #b33434;
+  --color-favorito: #f5a623;
+  --color-favorito-hover: #d98e0b;
+  --color-neutral: #4b5563;
+  --color-neutral-hover: #374151;
+
+  --color-surface: #ffffff;
+  --color-border: #e3e8ef;
+  --color-muted: #6b7280;
+  --color-media-bg: #f4f7fb;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 10px 22px rgba(0, 0, 0, 0.15);
+
+  --radius-md: 12px;
+  --radius-pill: 999px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    --color-surface: #1b1f26;
+    --color-border: #2c323c;
+    --color-muted: #9ca3af;
+    --color-media-bg: #242a33;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 10px 22px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* ---------- Base ---------- */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

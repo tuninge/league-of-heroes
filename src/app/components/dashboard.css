@@ -1,0 +1,145 @@
+.dashboard {
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard h2 {
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  margin: 8px 0 16px;
+}
+
+/* Contentor com scroll horizontal em ecrãs pequenos */
+.table-wrapper {
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+}
+
+.dashboard th {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 12px 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.dashboard td {
+  padding: 10px 8px;
+  text-align: center;
+  vertical-align: middle;
+  border-top: 1px solid var(--color-border);
+}
+
+.dashboard tbody tr:nth-child(even) {
+  background-color: color-mix(in srgb, var(--color-primary) 5%, transparent);
+}
+
+.dashboard tbody tr:hover {
+  background-color: color-mix(in srgb, var(--color-primary) 12%, transparent);
+}
+
+.dashboard img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: var(--color-media-bg);
+  display: block;
+  margin: 0 auto;
+}
+
+/* ---------- Botões de ação ---------- */
+.acoes-coluna {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: var(--color-primary);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+}
+
+.btn-danger:hover {
+  background-color: var(--color-danger-hover);
+}
+
+.btn-favorito {
+  background-color: var(--color-favorito);
+  color: #1f1f1f;
+}
+
+.btn-favorito:hover {
+  background-color: var(--color-favorito-hover);
+}
+
+.btn-neutral {
+  background-color: var(--color-neutral);
+}
+
+.btn-neutral:hover {
+  background-color: var(--color-neutral-hover);
+}
+
+/* Ficha 6: link "Adicionar Super-Herói" */
+.dashboard-topo {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+a.btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* Ficha 7: zona de referência para o loader e botões desativados */
+.dashboard {
+  position: relative;
+  min-height: 300px;
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.aviso-leitura {
+  text-align: center;
+  color: var(--color-muted);
+  margin: 0 0 12px;
+}
